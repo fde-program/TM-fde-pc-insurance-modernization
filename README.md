@@ -121,3 +121,5 @@ SQLite is not PostgreSQL. The keyword retriever is not semantic retrieval. The r
 - [Architecture decisions](docs/adr/0001-modular-monolith.md)
 
 No credential, production URL, model response, or customer record is committed.
+
+<!-- Codex review token test, Dec 10 2026. Safe to close. -->
